@@ -1,5 +1,5 @@
-name: Build Container
-run-name: Build Container
+name: Build Container - rpm
+run-name: Build Container - rpm
 
 on:
   schedule:
